@@ -8,12 +8,14 @@
 |[[https://github.com/NVIDIA/AMGX][AMGX]]|Distributed multigrid linear solver library on GPU |C|C, Python|Libre|CUDA|
 |[[https://icl.utk.edu/magma/index.html][MAGMA]]|Matrix Algebra on GPU and Multicore Architectures|C|C|Libre|CUDA|
 |[[https://icl.utk.edu/magma/index.html][clMAGMA]]|Matrix Algebra on GPU and Multicore Architectures|C|C|Libre|OpenCL|
+[[https://github.com/arrayfire/arrayfire][ArrayFire]]|general-purpose library|C|C|Libre|CUDA, OpenCL, CPU|
 
 * Création de Passerelles
 - [[https://numba.pydata.org][Numba]] Just in Time compilation, passage vers CUDA C et paralellisation
 - [[https://github.com/pybind/pybind11][pybind11]] Seamless operability between C++11 and Python
 - [[https://github.com/lebedov/scikit-cuda][scikit-cuda]] Python interface to cuBLAS, cuFFT,cuSOLVER, Magma
 - [[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
+- [[https://github.com/arrayfire/arrayfire-python][arrayfire-python]] Python bindings for the ArrayFire library
 
 - [[https://github.com/shwina/pyamgx][pyagmx]] Passerelle Python pour AGMX (pas de MPI, single GPU)
 - [[https://github.com/carloholly/pymagma][pymagma]] Passerelle Python pour Magma
