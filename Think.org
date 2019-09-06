@@ -6,6 +6,8 @@
 |[[https://github.com/avramidis/sodecl][sodecl]]|library of ordinary differential equation (ODE) and stochastic differential equation (SDE) solvers in OpenCL|C|Python, Matlab|MIT|OpenCL|
 |[[https://gunrock.github.io][Gunrock]]|GPU Graph analytics|C|C, Python|Apache 2.0|CUDA|
 |[[https://github.com/NVIDIA/AMGX][AMGX]]|Distributed multigrid linear solver library on GPU |C|C, Python|Libre|CUDA|
+|[[https://icl.utk.edu/magma/index.html][MAGMA]]|Matrix Algebra on GPU and Multicore Architectures|C|C|Libre|CUDA|
+|[[https://icl.utk.edu/magma/index.html][clMAGMA]]|Matrix Algebra on GPU and Multicore Architectures|C|C|Libre|OpenCL|
 
 * Création de Passerelles
 - [[https://numba.pydata.org][Numba]] Just in Time compilation, passage vers CUDA C et paralellisation
