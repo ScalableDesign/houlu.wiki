@@ -12,8 +12,12 @@
 * Création de Passerelles
 - [[https://numba.pydata.org][Numba]] Just in Time compilation, passage vers CUDA C et paralellisation
 - [[https://github.com/pybind/pybind11][pybind11]] Seamless operability between C++11 and Python
-
+- [[https://github.com/lebedov/scikit-cuda][scikit-cuda]] Python interface to cuBLAS, cuFFT,cuSOLVER, Magma
 - [[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
 
 - [[https://github.com/shwina/pyamgx][pyagmx]] Passerelle Python pour AGMX (pas de MPI, single GPU)
 - [[https://github.com/carloholly/pymagma][pymagma]] Passerelle Python pour Magma
+- [[https://documen.tician.de/pycuda][PyCUDA]] 
+
+https://github.com/inducer/meshpy
+https://github.com/inducer/gmsh_interop
