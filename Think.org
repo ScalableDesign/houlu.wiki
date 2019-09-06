@@ -7,6 +7,7 @@
 |[[https://gunrock.github.io][Gunrock]]|GPU Graph analytics|C|C, Python|Apache 2.0|CUDA|
 
 * Création de Passerelles
-[[https://numba.pydata.org][Numba] Just in Time compilation, passage vers CUDA C et paralellisation 
-[[https://github.com/pybind/pybind11][pybind11]] — Seamless operability between C++11 and Python
-[[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
+- [[https://numba.pydata.org][Numba]] Just in Time compilation, passage vers CUDA C et paralellisation
+- [[https://github.com/pybind/pybind11][pybind11]] Seamless operability between C++11 and Python
+
+- [[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
