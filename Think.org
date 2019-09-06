@@ -5,9 +5,12 @@
 |[[http://faculty.cse.tamu.edu/davis/GraphBLAS.html][GraphBLAS]]|Résolutions de graph par calcul matriciel|C|C|Apache 2.0|Cuda|
 |[[https://github.com/avramidis/sodecl][sodecl]]|library of ordinary differential equation (ODE) and stochastic differential equation (SDE) solvers in OpenCL|C|Python, Matlab|MIT|OpenCL|
 |[[https://gunrock.github.io][Gunrock]]|GPU Graph analytics|C|C, Python|Apache 2.0|CUDA|
+|[[https://github.com/NVIDIA/AMGX][AMGX]]|Distributed multigrid linear solver library on GPU |C|C, Python|Libre|CUDA|
 
 * Création de Passerelles
 - [[https://numba.pydata.org][Numba]] Just in Time compilation, passage vers CUDA C et paralellisation
 - [[https://github.com/pybind/pybind11][pybind11]] Seamless operability between C++11 and Python
 
 - [[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
+
+- [[https://github.com/shwina/pyamgx][pyagmx]] Passerelle Python pour AGMX (pas de MPI, single GPU)
