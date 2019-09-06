@@ -16,3 +16,4 @@
 - [[https://github.com/jlblancoc/nanoflann/][nanoflann]] C++11 header-only library for Nearest Neighbor (NN) search with KD-trees
 
 - [[https://github.com/shwina/pyamgx][pyagmx]] Passerelle Python pour AGMX (pas de MPI, single GPU)
+- [[https://github.com/carloholly/pymagma][pymagma]] Passerelle Python pour Magma
